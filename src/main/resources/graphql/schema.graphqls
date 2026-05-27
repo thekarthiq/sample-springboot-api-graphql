@@ -1,0 +1,16 @@
+type Student {
+    id: ID!
+    name: String!
+    email: String!
+    age: Int!
+}
+
+type Query {
+    student(id: ID!): Student
+    students: [Student!]!
+    studentByEmail(email: String!): Student
+}
+
+type Mutation {
+    createStudent(name: String!, email: String!, age: Int!): Student
+}
